@@ -1,4 +1,3 @@
-# 13/11/2025 
 # By Nicholas Chang
 
 # STM32H747XIH6 – Dual-Channel 250 kS/s ADC + USB CDC Data Acquisition Firmware
